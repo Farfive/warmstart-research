@@ -1,0 +1,746 @@
+{
+  "date": "2026-12-20T20:50:30.270Z",
+  "summary": {
+    "standard10": {
+      "hits": 16,
+      "textTokens": 1054,
+      "resultTokens": 4241
+    },
+    "compact10": {
+      "hits": 16,
+      "textTokens": 1054,
+      "resultTokens": 3544
+    },
+    "compact3": {
+      "hits": 16,
+      "textTokens": 761,
+      "resultTokens": 2687
+    }
+  },
+  "rows": [
+    {
+      "query": "sales pipeline",
+      "target": "mini-crm",
+      "mode": "standard10",
+      "ids": [
+        "mini-crm"
+      ],
+      "hit": true,
+      "textTokens": 23,
+      "resultTokens": 108
+    },
+    {
+      "query": "sales pipeline",
+      "target": "mini-crm",
+      "mode": "compact10",
+      "ids": [
+        "mini-crm"
+      ],
+      "hit": true,
+      "textTokens": 23,
+      "resultTokens": 93
+    },
+    {
+      "query": "sales pipeline",
+      "target": "mini-crm",
+      "mode": "compact3",
+      "ids": [
+        "mini-crm"
+      ],
+      "hit": true,
+      "textTokens": 23,
+      "resultTokens": 93
+    },
+    {
+      "query": "appointment scheduling",
+      "target": "booking-app",
+      "mode": "standard10",
+      "ids": [
+        "booking-app"
+      ],
+      "hit": true,
+      "textTokens": 20,
+      "resultTokens": 99
+    },
+    {
+      "query": "appointment scheduling",
+      "target": "booking-app",
+      "mode": "compact10",
+      "ids": [
+        "booking-app"
+      ],
+      "hit": true,
+      "textTokens": 20,
+      "resultTokens": 87
+    },
+    {
+      "query": "appointment scheduling",
+      "target": "booking-app",
+      "mode": "compact3",
+      "ids": [
+        "booking-app"
+      ],
+      "hit": true,
+      "textTokens": 20,
+      "resultTokens": 87
+    },
+    {
+      "query": "agent approvals",
+      "target": "agent-approval",
+      "mode": "standard10",
+      "ids": [
+        "agent-trace-eval"
+      ],
+      "hit": false,
+      "textTokens": 20,
+      "resultTokens": 98
+    },
+    {
+      "query": "agent approvals",
+      "target": "agent-approval",
+      "mode": "compact10",
+      "ids": [
+        "agent-trace-eval"
+      ],
+      "hit": false,
+      "textTokens": 20,
+      "resultTokens": 85
+    },
+    {
+      "query": "agent approvals",
+      "target": "agent-approval",
+      "mode": "compact3",
+      "ids": [
+        "agent-trace-eval"
+      ],
+      "hit": false,
+      "textTokens": 20,
+      "resultTokens": 85
+    },
+    {
+      "query": "rag permissions",
+      "target": "rag-access-tests",
+      "mode": "standard10",
+      "ids": [
+        "rag-access-tests",
+        "internal-knowledge-base"
+      ],
+      "hit": true,
+      "textTokens": 39,
+      "resultTokens": 164
+    },
+    {
+      "query": "rag permissions",
+      "target": "rag-access-tests",
+      "mode": "compact10",
+      "ids": [
+        "rag-access-tests",
+        "internal-knowledge-base"
+      ],
+      "hit": true,
+      "textTokens": 39,
+      "resultTokens": 138
+    },
+    {
+      "query": "rag permissions",
+      "target": "rag-access-tests",
+      "mode": "compact3",
+      "ids": [
+        "rag-access-tests",
+        "internal-knowledge-base"
+      ],
+      "hit": true,
+      "textTokens": 39,
+      "resultTokens": 138
+    },
+    {
+      "query": "invoice pdf",
+      "target": "invoice-generator",
+      "mode": "standard10",
+      "ids": [
+        "invoice-generator",
+        "claude-extractor",
+        "einvoice-inbox"
+      ],
+      "hit": true,
+      "textTokens": 75,
+      "resultTokens": 309
+    },
+    {
+      "query": "invoice pdf",
+      "target": "invoice-generator",
+      "mode": "compact10",
+      "ids": [
+        "invoice-generator",
+        "claude-extractor",
+        "einvoice-inbox"
+      ],
+      "hit": true,
+      "textTokens": 75,
+      "resultTokens": 252
+    },
+    {
+      "query": "invoice pdf",
+      "target": "invoice-generator",
+      "mode": "compact3",
+      "ids": [
+        "invoice-generator",
+        "claude-extractor",
+        "einvoice-inbox"
+      ],
+      "hit": true,
+      "textTokens": 75,
+      "resultTokens": 252
+    },
+    {
+      "query": "customer tickets",
+      "target": "support-inbox",
+      "mode": "standard10",
+      "ids": [
+        "support-inbox",
+        "ticket-triage"
+      ],
+      "hit": true,
+      "textTokens": 42,
+      "resultTokens": 170
+    },
+    {
+      "query": "customer tickets",
+      "target": "support-inbox",
+      "mode": "compact10",
+      "ids": [
+        "support-inbox",
+        "ticket-triage"
+      ],
+      "hit": true,
+      "textTokens": 42,
+      "resultTokens": 142
+    },
+    {
+      "query": "customer tickets",
+      "target": "support-inbox",
+      "mode": "compact3",
+      "ids": [
+        "support-inbox",
+        "ticket-triage"
+      ],
+      "hit": true,
+      "textTokens": 42,
+      "resultTokens": 142
+    },
+    {
+      "query": "kanban",
+      "target": "kanban-board",
+      "mode": "standard10",
+      "ids": [
+        "kanban-board",
+        "hiring-pipeline"
+      ],
+      "hit": true,
+      "textTokens": 41,
+      "resultTokens": 186
+    },
+    {
+      "query": "kanban",
+      "target": "kanban-board",
+      "mode": "compact10",
+      "ids": [
+        "kanban-board",
+        "hiring-pipeline"
+      ],
+      "hit": true,
+      "textTokens": 41,
+      "resultTokens": 154
+    },
+    {
+      "query": "kanban",
+      "target": "kanban-board",
+      "mode": "compact3",
+      "ids": [
+        "kanban-board",
+        "hiring-pipeline"
+      ],
+      "hit": true,
+      "textTokens": 41,
+      "resultTokens": 154
+    },
+    {
+      "query": "landing page",
+      "target": "landing-page",
+      "mode": "standard10",
+      "ids": [
+        "landing-page",
+        "nextjs-saas"
+      ],
+      "hit": true,
+      "textTokens": 49,
+      "resultTokens": 206
+    },
+    {
+      "query": "landing page",
+      "target": "landing-page",
+      "mode": "compact10",
+      "ids": [
+        "landing-page",
+        "nextjs-saas"
+      ],
+      "hit": true,
+      "textTokens": 49,
+      "resultTokens": 173
+    },
+    {
+      "query": "landing page",
+      "target": "landing-page",
+      "mode": "compact3",
+      "ids": [
+        "landing-page",
+        "nextjs-saas"
+      ],
+      "hit": true,
+      "textTokens": 49,
+      "resultTokens": 173
+    },
+    {
+      "query": "customer portal",
+      "target": "enterprise-saas",
+      "mode": "standard10",
+      "ids": [
+        "saas-billing",
+        "stripe-checkout"
+      ],
+      "hit": false,
+      "textTokens": 42,
+      "resultTokens": 168
+    },
+    {
+      "query": "customer portal",
+      "target": "enterprise-saas",
+      "mode": "compact10",
+      "ids": [
+        "saas-billing",
+        "stripe-checkout"
+      ],
+      "hit": false,
+      "textTokens": 42,
+      "resultTokens": 144
+    },
+    {
+      "query": "customer portal",
+      "target": "enterprise-saas",
+      "mode": "compact3",
+      "ids": [
+        "saas-billing",
+        "stripe-checkout"
+      ],
+      "hit": false,
+      "textTokens": 42,
+      "resultTokens": 144
+    },
+    {
+      "query": "expense tracker",
+      "target": "budget-tracker",
+      "mode": "standard10",
+      "ids": [
+        "budget-tracker"
+      ],
+      "hit": true,
+      "textTokens": 22,
+      "resultTokens": 107
+    },
+    {
+      "query": "expense tracker",
+      "target": "budget-tracker",
+      "mode": "compact10",
+      "ids": [
+        "budget-tracker"
+      ],
+      "hit": true,
+      "textTokens": 22,
+      "resultTokens": 91
+    },
+    {
+      "query": "expense tracker",
+      "target": "budget-tracker",
+      "mode": "compact3",
+      "ids": [
+        "budget-tracker"
+      ],
+      "hit": true,
+      "textTokens": 22,
+      "resultTokens": 91
+    },
+    {
+      "query": "chatbot",
+      "target": "ai-chat-app",
+      "mode": "standard10",
+      "ids": [
+        "rag-chatbot",
+        "ai-chat-app",
+        "telegram-bot",
+        "retrieval-eval"
+      ],
+      "hit": true,
+      "textTokens": 87,
+      "resultTokens": 360
+    },
+    {
+      "query": "chatbot",
+      "target": "ai-chat-app",
+      "mode": "compact10",
+      "ids": [
+        "rag-chatbot",
+        "ai-chat-app",
+        "telegram-bot",
+        "retrieval-eval"
+      ],
+      "hit": true,
+      "textTokens": 87,
+      "resultTokens": 299
+    },
+    {
+      "query": "chatbot",
+      "target": "ai-chat-app",
+      "mode": "compact3",
+      "ids": [
+        "rag-chatbot",
+        "ai-chat-app",
+        "telegram-bot"
+      ],
+      "hit": true,
+      "textTokens": 71,
+      "resultTokens": 244
+    },
+    {
+      "query": "product roadmap",
+      "target": "product-roadmap",
+      "mode": "standard10",
+      "ids": [
+        "product-roadmap"
+      ],
+      "hit": true,
+      "textTokens": 21,
+      "resultTokens": 103
+    },
+    {
+      "query": "product roadmap",
+      "target": "product-roadmap",
+      "mode": "compact10",
+      "ids": [
+        "product-roadmap"
+      ],
+      "hit": true,
+      "textTokens": 21,
+      "resultTokens": 87
+    },
+    {
+      "query": "product roadmap",
+      "target": "product-roadmap",
+      "mode": "compact3",
+      "ids": [
+        "product-roadmap"
+      ],
+      "hit": true,
+      "textTokens": 21,
+      "resultTokens": 87
+    },
+    {
+      "query": "feedback survey",
+      "target": "forms-surveys",
+      "mode": "standard10",
+      "ids": [
+        "forms-surveys"
+      ],
+      "hit": true,
+      "textTokens": 22,
+      "resultTokens": 107
+    },
+    {
+      "query": "feedback survey",
+      "target": "forms-surveys",
+      "mode": "compact10",
+      "ids": [
+        "forms-surveys"
+      ],
+      "hit": true,
+      "textTokens": 22,
+      "resultTokens": 91
+    },
+    {
+      "query": "feedback survey",
+      "target": "forms-surveys",
+      "mode": "compact3",
+      "ids": [
+        "forms-surveys"
+      ],
+      "hit": true,
+      "textTokens": 22,
+      "resultTokens": 91
+    },
+    {
+      "query": "online shop",
+      "target": "online-store",
+      "mode": "standard10",
+      "ids": [
+        "shop-terms-draft",
+        "online-store",
+        "product-descriptions"
+      ],
+      "hit": true,
+      "textTokens": 65,
+      "resultTokens": 246
+    },
+    {
+      "query": "online shop",
+      "target": "online-store",
+      "mode": "compact10",
+      "ids": [
+        "shop-terms-draft",
+        "online-store",
+        "product-descriptions"
+      ],
+      "hit": true,
+      "textTokens": 65,
+      "resultTokens": 201
+    },
+    {
+      "query": "online shop",
+      "target": "online-store",
+      "mode": "compact3",
+      "ids": [
+        "shop-terms-draft",
+        "online-store",
+        "product-descriptions"
+      ],
+      "hit": true,
+      "textTokens": 65,
+      "resultTokens": 201
+    },
+    {
+      "query": "csv python",
+      "target": "py-read-csv",
+      "mode": "standard10",
+      "ids": [
+        "py-read-csv",
+        "py-write-csv",
+        "batch-processor",
+        "py-normalize-headers",
+        "streamlit-app",
+        "web-scraper",
+        "data-pipeline",
+        "einvoice-inbox",
+        "sepa-payments"
+      ],
+      "hit": true,
+      "textTokens": 202,
+      "resultTokens": 763
+    },
+    {
+      "query": "csv python",
+      "target": "py-read-csv",
+      "mode": "compact10",
+      "ids": [
+        "py-read-csv",
+        "py-write-csv",
+        "batch-processor",
+        "py-normalize-headers",
+        "streamlit-app",
+        "web-scraper",
+        "data-pipeline",
+        "einvoice-inbox",
+        "sepa-payments"
+      ],
+      "hit": true,
+      "textTokens": 202,
+      "resultTokens": 627
+    },
+    {
+      "query": "csv python",
+      "target": "py-read-csv",
+      "mode": "compact3",
+      "ids": [
+        "py-read-csv",
+        "py-write-csv",
+        "batch-processor"
+      ],
+      "hit": true,
+      "textTokens": 72,
+      "resultTokens": 222
+    },
+    {
+      "query": "parse amount",
+      "target": "py-parse-amount",
+      "mode": "standard10",
+      "ids": [
+        "py-parse-amount"
+      ],
+      "hit": true,
+      "textTokens": 20,
+      "resultTokens": 84
+    },
+    {
+      "query": "parse amount",
+      "target": "py-parse-amount",
+      "mode": "compact10",
+      "ids": [
+        "py-parse-amount"
+      ],
+      "hit": true,
+      "textTokens": 20,
+      "resultTokens": 73
+    },
+    {
+      "query": "parse amount",
+      "target": "py-parse-amount",
+      "mode": "compact3",
+      "ids": [
+        "py-parse-amount"
+      ],
+      "hit": true,
+      "textTokens": 20,
+      "resultTokens": 73
+    },
+    {
+      "query": "regression risk",
+      "target": "change-impact",
+      "mode": "standard10",
+      "ids": [],
+      "hit": false,
+      "textTokens": 4,
+      "resultTokens": 22
+    },
+    {
+      "query": "regression risk",
+      "target": "change-impact",
+      "mode": "compact10",
+      "ids": [],
+      "hit": false,
+      "textTokens": 4,
+      "resultTokens": 22
+    },
+    {
+      "query": "regression risk",
+      "target": "change-impact",
+      "mode": "compact3",
+      "ids": [],
+      "hit": false,
+      "textTokens": 4,
+      "resultTokens": 22
+    },
+    {
+      "query": "new repository orientation",
+      "target": "repo-onboarding",
+      "mode": "standard10",
+      "ids": [],
+      "hit": false,
+      "textTokens": 4,
+      "resultTokens": 22
+    },
+    {
+      "query": "new repository orientation",
+      "target": "repo-onboarding",
+      "mode": "compact10",
+      "ids": [],
+      "hit": false,
+      "textTokens": 4,
+      "resultTokens": 22
+    },
+    {
+      "query": "new repository orientation",
+      "target": "repo-onboarding",
+      "mode": "compact3",
+      "ids": [],
+      "hit": false,
+      "textTokens": 4,
+      "resultTokens": 22
+    },
+    {
+      "query": "review pull request",
+      "target": "code-review",
+      "mode": "standard10",
+      "ids": [
+        "code-review",
+        "pr-description"
+      ],
+      "hit": true,
+      "textTokens": 40,
+      "resultTokens": 153
+    },
+    {
+      "query": "review pull request",
+      "target": "code-review",
+      "mode": "compact10",
+      "ids": [
+        "code-review",
+        "pr-description"
+      ],
+      "hit": true,
+      "textTokens": 40,
+      "resultTokens": 124
+    },
+    {
+      "query": "review pull request",
+      "target": "code-review",
+      "mode": "compact3",
+      "ids": [
+        "code-review",
+        "pr-description"
+      ],
+      "hit": true,
+      "textTokens": 40,
+      "resultTokens": 124
+    },
+    {
+      "query": "python api",
+      "target": "fastapi-service",
+      "mode": "standard10",
+      "ids": [
+        "fastapi-service",
+        "web-scraper",
+        "api-reference",
+        "py-cursor-pages",
+        "py-write-jsonl",
+        "py-bounded-map",
+        "py-page-slice",
+        "py-parse-flags",
+        "py-parse-size",
+        "py-parse-sse"
+      ],
+      "hit": true,
+      "textTokens": 216,
+      "resultTokens": 766
+    },
+    {
+      "query": "python api",
+      "target": "fastapi-service",
+      "mode": "compact10",
+      "ids": [
+        "fastapi-service",
+        "web-scraper",
+        "api-reference",
+        "py-cursor-pages",
+        "py-write-jsonl",
+        "py-bounded-map",
+        "py-page-slice",
+        "py-parse-flags",
+        "py-parse-size",
+        "py-parse-sse"
+      ],
+      "hit": true,
+      "textTokens": 216,
+      "resultTokens": 639
+    },
+    {
+      "query": "python api",
+      "target": "fastapi-service",
+      "mode": "compact3",
+      "ids": [
+        "fastapi-service",
+        "web-scraper",
+        "api-reference"
+      ],
+      "hit": true,
+      "textTokens": 69,
+      "resultTokens": 242
+    }
+  ]
+}
