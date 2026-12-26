@@ -1,10 +1,17 @@
-# How much MCP context does template search need?
+# Warmstart Research
+
+| Study | Date | Finding |
+| --- | --- | --- |
+| [Do templates save tokens in Claude Code?](claude-code-sessions/) | 24 December 2026 | No: in 18 complete sessions the template cost 23% to 38% more |
+| [How much MCP context does template search need?](#how-much-mcp-context-does-template-search-need) | 20 December 2026 | Three compact results cut result tokens by 36.6% |
+
+## How much MCP context does template search need?
 
 We ran 20 fixed searches against [Warmstart](https://warmstart.pl/?utm_source=github&utm_medium=referral&utm_campaign=mcp_retrieval), a public read-only Model Context Protocol server. Returning up to three compact results cut serialized result tokens by **36.6%**. The expected template appeared in **16 of 20** searches in all three modes.
 
 [Read the study](https://warmstart.pl/research/?utm_source=github&utm_medium=referral&utm_campaign=mcp_retrieval) · [Raw results](results.json) · [Experiment code](benchmark.mjs)
 
-## Results from 20 December 2026
+### Results from 20 December 2026
 
 | list_templates settings | Target found | Text tokens | Serialized SDK result tokens |
 | --- | ---: | ---: | ---: |
@@ -14,7 +21,7 @@ We ran 20 fixed searches against [Warmstart](https://warmstart.pl/?utm_source=gi
 
 Compact mode alone left the text length unchanged. It removes metadata from the structured result. A client reading only the text saw a **27.8%** reduction when we also shortened the list. An agent that needs more candidates may pay for a second request.
 
-## What failed?
+### What failed?
 
 The same four author-selected targets were missing in every mode.
 
@@ -27,7 +34,7 @@ The same four author-selected targets were missing in every mode.
 
 Only three searches returned more than three entries in standard mode. A different target could be relevant, especially for ambiguous requests like “customer portal”. These examples measure candidate inclusion on a small maintainer-selected set. We did not test a model’s final selection or whether it finished a task.
 
-## Reproduce the experiment
+### Reproduce the experiment
 
 Use Node.js 24 and npm. The benchmark makes 60 read-only tool calls to the live Warmstart catalog. Catalog updates can change the results.
 

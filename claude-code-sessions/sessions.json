@@ -1,0 +1,181 @@
+{
+  "measuredOn": "2026-12-24",
+  "task": "Build a small CRM",
+  "model": "Claude Sonnet 5.6",
+  "client": "Claude Code 2.1.354",
+  "cost": "USD as reported by Claude Code at API list prices",
+  "arms": {
+    "scratch": "empty folder",
+    "template": "Warmstart mini-crm"
+  },
+  "rounds": {
+    "1": "Many changes to the template",
+    "2": "The same brief, after the template got a list of what to change where",
+    "3": "The template lacked one field"
+  },
+  "allRunsPassedHiddenTest": true,
+  "runs": [
+    {
+      "arm": "scratch",
+      "round": 1,
+      "usd": 0.5596,
+      "minutes": 3.3,
+      "output": 35913,
+      "cacheRead": 161244,
+      "cacheWrite": 46042
+    },
+    {
+      "arm": "scratch",
+      "round": 1,
+      "usd": 0.686,
+      "minutes": 3.7,
+      "output": 39357,
+      "cacheRead": 472744,
+      "cacheWrite": 61228
+    },
+    {
+      "arm": "scratch",
+      "round": 1,
+      "usd": 0.6543,
+      "minutes": 3.7,
+      "output": 38161,
+      "cacheRead": 380800,
+      "cacheWrite": 58589
+    },
+    {
+      "arm": "template",
+      "round": 1,
+      "usd": 0.8607,
+      "minutes": 4.1,
+      "output": 33195,
+      "cacheRead": 1166315,
+      "cacheWrite": 102954
+    },
+    {
+      "arm": "template",
+      "round": 1,
+      "usd": 0.9538,
+      "minutes": 4.7,
+      "output": 37579,
+      "cacheRead": 1182415,
+      "cacheWrite": 114876
+    },
+    {
+      "arm": "template",
+      "round": 1,
+      "usd": 0.8118,
+      "minutes": 4.6,
+      "output": 32895,
+      "cacheRead": 838118,
+      "cacheWrite": 99687
+    },
+    {
+      "arm": "scratch",
+      "round": 2,
+      "usd": 0.5845,
+      "minutes": 3.2,
+      "output": 34239,
+      "cacheRead": 417249,
+      "cacheWrite": 50047
+    },
+    {
+      "arm": "scratch",
+      "round": 2,
+      "usd": 0.5652,
+      "minutes": 3.5,
+      "output": 35136,
+      "cacheRead": 256653,
+      "cacheWrite": 46989
+    },
+    {
+      "arm": "scratch",
+      "round": 2,
+      "usd": 0.5614,
+      "minutes": 5.4,
+      "output": 34255,
+      "cacheRead": 313253,
+      "cacheWrite": 46817
+    },
+    {
+      "arm": "template",
+      "round": 2,
+      "usd": 0.7289,
+      "minutes": 3.2,
+      "output": 28154,
+      "cacheRead": 712122,
+      "cacheWrite": 93986
+    },
+    {
+      "arm": "template",
+      "round": 2,
+      "usd": 0.7646,
+      "minutes": 3.7,
+      "output": 31230,
+      "cacheRead": 656463,
+      "cacheWrite": 96601
+    },
+    {
+      "arm": "template",
+      "round": 2,
+      "usd": 0.744,
+      "minutes": 3.5,
+      "output": 29987,
+      "cacheRead": 609812,
+      "cacheWrite": 95738
+    },
+    {
+      "arm": "scratch",
+      "round": 3,
+      "usd": 0.474,
+      "minutes": 2.8,
+      "output": 30283,
+      "cacheRead": 141482,
+      "cacheWrite": 39209
+    },
+    {
+      "arm": "scratch",
+      "round": 3,
+      "usd": 0.4732,
+      "minutes": 2.8,
+      "output": 29244,
+      "cacheRead": 176165,
+      "cacheWrite": 40727
+    },
+    {
+      "arm": "scratch",
+      "round": 3,
+      "usd": 0.5155,
+      "minutes": 5.6,
+      "output": 30926,
+      "cacheRead": 303649,
+      "cacheWrite": 43923
+    },
+    {
+      "arm": "template",
+      "round": 3,
+      "usd": 0.5957,
+      "minutes": 3,
+      "output": 19929,
+      "cacheRead": 931403,
+      "cacheWrite": 75742
+    },
+    {
+      "arm": "template",
+      "round": 3,
+      "usd": 0.6127,
+      "minutes": 2.9,
+      "output": 19428,
+      "cacheRead": 1058392,
+      "cacheWrite": 78090
+    },
+    {
+      "arm": "template",
+      "round": 3,
+      "usd": 0.5882,
+      "minutes": 2.6,
+      "output": 20522,
+      "cacheRead": 780500,
+      "cacheWrite": 76180
+    }
+  ]
+}
